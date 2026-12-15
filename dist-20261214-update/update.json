@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "identityName": "NousResearch.HermesBundled",
+  "targetVersion": "2026.8340.2061.0",
+  "packageFile": "HermesBundled-target.msixbundle",
+  "sha256": "replace-with-target-msixbundle-sha256",
+  "note": "Replace packageFile and sha256 for each future same-family stable MSIXBUNDLE release."
+}

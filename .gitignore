@@ -1,0 +1,7 @@
+# The 1.76 GiB offline payload is published as GitHub Release assets, not Git blobs.
+dist-20261214/payload/
+downloads/
+*.msix
+*.msixbundle
+*.zip
+
