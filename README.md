@@ -9,9 +9,9 @@
 请从 GitHub Releases 下载 `v1.0.4-offline`：
 
 - `Hermes-Offline-v1.0.4-installer-kit.zip`：安装脚本、元数据、校验清单和说明；
-- `Hermes-Offline-v1.0.4-payload.zip`：官方 MSIXBUNDLE 分卷目录。
+- `part-00.msix.part` 至 `part-17.msix.part`：官方 MSIXBUNDLE 分卷（共 18 个）。
 
-先解压 installer kit，再将 payload zip 解压到同一目录，使其形成 `payload/part-XX.msix.part` 结构，然后运行 `Install-Hermes-Offline.cmd`。安装器会先校验每卷和完整包 SHA256，再调用 Windows AppX 安装服务。
+先解压 installer kit，建立 `payload` 子目录，把 18 个分卷放入其中形成 `payload/part-XX.msix.part` 结构，然后运行 `Install-Hermes-Offline.cmd`。安装器会先校验每卷和完整包 SHA256，再调用 Windows AppX 安装服务。
 
 ## 最小更新器
 
